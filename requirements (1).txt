@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langserve
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+faiss-cpu
+google-generativeai
+pydantic
+requests
+sse-starlette
